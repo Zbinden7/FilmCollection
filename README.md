@@ -50,7 +50,7 @@ Applikationen använder en relationell SQLite-databas med kopplingstabeller för
 
 Databasstrukturen möjliggör bland annat att en person kan medverka i flera filmer och ha olika roller, exempelvis som både regissör och skådespelare, utan att personens grunduppgifter dupliceras.
 
-![ER-diagram](er diagram.png)
+![ER-diagram](er-diagram.png)
 
 I detta repository ingår en demonstrationsdatabas med 50 filmer.
 
