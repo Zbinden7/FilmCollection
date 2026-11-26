@@ -34,13 +34,13 @@ Projektet började som ett sätt att organisera min växande filmsamling och hå
 
 ### Filmsamling
 
-![Filmsamling](screenshots/collection.png)
+![FilmCollection](screenshots/index.png)
 
 Applikationens huvudsida med sökfunktion, filtrering, sortering och färgkodade filmomslag som visar om en film är sedd eller osedd.
 
 ### Filmdetaljer
 
-![Filmdetaljer](screenshots/movie-details.png)
+![Filmdetaljer](screenshots/movieDetails.png)
 
 Detaljerad information om en film med handling, genrer, format, regissörer, skådespelare och visningsstatus.
 
@@ -50,7 +50,7 @@ Applikationen använder en relationell SQLite-databas med kopplingstabeller för
 
 Databasstrukturen möjliggör bland annat att en person kan medverka i flera filmer och ha olika roller, exempelvis som både regissör och skådespelare, utan att personens grunduppgifter dupliceras.
 
-![ER-diagram](er-diagram.png)
+![ER-diagram](er diagram.png)
 
 I detta repository ingår en demonstrationsdatabas med 50 filmer.
 
